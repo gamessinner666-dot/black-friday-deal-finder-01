@@ -11,14 +11,14 @@ export function renderCompareView(deals, facets) {
     const offersHtml = d.offers.map((o, i) => {
       const style = i === 0
         ? 'background:var(--low-bg);border:1px solid var(--low-bd);color:var(--low);font-weight:800'
-        : 'background:var(--surface-alt);border:1px solid var(--border);color:var(--ink-muted);font-weight:650';
+        : 'background:var(--surface-alt);border:1px solid var(--border);color:var(--muted);font-weight:650';
       return `<a href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;gap:4px;padding:3px 7px;border-radius:5px;text-decoration:none;font-size:12px;margin:2px 4px 2px 0;${style}" class="nums">${escapeHtml(o.store)} ${formatUsd(o.price)} ↗</a>`;
     }).join('');
 
     return `<tr>
       <td>
         <strong><a href="#/deal/${encodeURIComponent(d.id)}" style="color:inherit;text-decoration:none">${escapeHtml(d.title)}</a></strong><br>
-        <small style="color:var(--ink-soft)">${escapeHtml(d.category)} · Checked ${escapeHtml(formatCheckUtc(d.checked))}</small>
+        <small style="color:var(--soft)">${escapeHtml(d.category)} · Checked ${escapeHtml(formatCheckUtc(d.checked))}</small>
       </td>
       <td>${offersHtml}</td>
       <td class="nums">${d.storeSpread > 0 ? `<span class="spread-pill">Save ${formatUsd(d.storeSpread)}</span>` : `<span class="compare-chip">Matched</span>`}</td>
@@ -30,7 +30,7 @@ export function renderCompareView(deals, facets) {
   return `<a class="back-link" href="#/">← Back to all verified deals</a>
   <section class="section-card">
     <h1 style="margin:0 0 4px;font-size:22px;font-weight:850">Cross-Store Price Comparison (${facets.compareCount} Products)</h1>
-    <p style="margin:0 0 12px;color:var(--ink-muted)">Same exact model checked across multiple retailers on Nov 28, 2026 UTC, ordered by the largest retailer price spread first.</p>
+    <p style="margin:0 0 12px;color:var(--muted)">Same exact model checked across multiple retailers on Nov 28, 2026 UTC, ordered by the largest retailer price spread first.</p>
     <div class="deal-table-wrap" style="border:0;box-shadow:none">
       <table class="deal-table">
         <thead>
@@ -56,7 +56,7 @@ export function renderTrapsView(deals, facets) {
   return `<a class="back-link" href="#/">← Back to all verified deals</a>
   <section class="section-card">
     <h1 style="margin:0 0 4px;font-size:22px;font-weight:850">Padded Lists &amp; Routine Sales Watchlist (${facets.trapCount} Flagged)</h1>
-    <p style="margin:0 0 14px;color:var(--ink-muted)">Not every Black Friday banner is a true bargain. Below are ${facets.paddedCount} listings with inflated "was" anchors and ${facets.routineCount} routine seasonal cuts we flagged so shoppers can compare real street value before buying.</p>
+    <p style="margin:0 0 14px;color:var(--muted)">Not every Black Friday banner is a true bargain. Below are ${facets.paddedCount} listings with inflated "was" anchors and ${facets.routineCount} routine seasonal cuts we flagged so shoppers can compare real street value before buying.</p>
     <div class="deal-grid">
       ${flagged.map((d) => `<article class="deal-card ${d.verdictMeta.cssClass}">
         <div class="card-meta">
@@ -88,8 +88,8 @@ export function renderTrapsView(deals, facets) {
 export function renderMethodView(facets, meta) {
   return `<a class="back-link" href="#/">← Back to all verified deals</a>
   <section class="section-card">
-    <h1 style="margin:0 0 8px;font-size:22px;font-weight:850">How FloorPrice Audits Every Black Friday &amp; Cyber Monday Deal</h1>
-    <p style="color:var(--ink-muted);max-width:74ch">FloorPrice is a static, offline-ready deal index containing <strong>${facets.total}</strong> real products checked live on <strong>${escapeHtml(meta.checkedLabel)}</strong> across <strong>${facets.stores.length}</strong> primary stores and <strong>${facets.compareCount}</strong> multi-retailer comparisons. Every store link points directly to the product page with no affiliate redirects or tracking pixels.</p>
+    <h1 style="margin:0 0 8px;font-size:22px;font-weight:850">How NetPrice Audits Every Black Friday &amp; Cyber Monday Deal</h1>
+    <p style="color:var(--muted);max-width:74ch">NetPrice is a static, offline-ready deal desk containing <strong>${facets.total}</strong> real products checked live on <strong>${escapeHtml(meta.checkedLabel)}</strong> across <strong>${facets.stores.length}</strong> primary stores and <strong>${facets.compareCount}</strong> multi-retailer comparisons. Every store link points directly to the product page with no affiliate redirects or tracking pixels.</p>
 
     <div class="deal-grid" style="margin-top:14px">
       <div class="deal-card v-low">
@@ -110,6 +110,6 @@ export function renderMethodView(facets, meta) {
     </div>
 
     <h2 style="margin-top:18px">Deal Score Formula (0–100)</h2>
-    <p style="color:var(--ink-muted);max-width:78ch">Each deal's score combines its verdict tier (Record Low, Strong Cut, Routine Sale, or Padded List), its <strong>real discount below typical 90-day street price</strong> rather than inflated MSRP alone, multi-store price-beat spread, and actionable savings bonuses. All math runs client-side in <code>app/lib/verdict.js</code>.</p>
+    <p style="color:var(--muted);max-width:78ch">Each deal's score combines its verdict tier (Record Low, Strong Cut, Routine Sale, or Padded List), its <strong>real discount below typical 90-day street price</strong> rather than inflated MSRP alone, multi-store price-beat spread, and actionable savings bonuses. All math runs client-side in <code>app/lib/verdict.js</code>.</p>
   </section>`;
 }

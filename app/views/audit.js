@@ -39,7 +39,7 @@ function renderCrossStoreTable(deal) {
     return `<tr>
       <td><strong>${escapeHtml(offer.store)}</strong> ${badge}</td>
       <td>${escapeHtml(offer.note ?? deal.condition)}</td>
-      <td class="nums"><strong>${formatUsd(offer.price)}</strong> <s style="color:var(--ink-soft)">${formatUsd(offer.was)}</s></td>
+      <td class="nums"><strong>${formatUsd(offer.price)}</strong> <s style="color:var(--soft)">${formatUsd(offer.was)}</s></td>
       <td style="text-align:right"><a class="btn-shop" href="${escapeHtml(offer.url)}" target="_blank" rel="noopener noreferrer">Shop ${escapeHtml(offer.store)} ↗</a></td>
     </tr>`;
   }).join('');
@@ -47,7 +47,7 @@ function renderCrossStoreTable(deal) {
   return `<section class="section-card">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">
       <h2 style="margin:0">Cross-Store Live Price Check (${deal.storeCount} Retailer${deal.storeCount > 1 ? 's' : ''})</h2>
-      <span class="nums" style="font-size:12px;color:var(--ink-soft);font-weight:600">
+      <span class="nums" style="font-size:12px;color:var(--soft);font-weight:600">
         ${deal.storeSpread > 0 ? `Retailer spread: ${formatUsd(deal.storeSpread)}` : 'Matched across checked stores'} · Checked ${escapeHtml(formatCheckUtc(deal.checked))}
       </span>
     </div>
@@ -121,7 +121,7 @@ export function renderDealAudit(deal, allDeals, savedIds) {
       <div>
         <span class="verdict-badge ${vm.badgeClass}">${escapeHtml(vm.label)}</span>
         <h2 style="margin-top:6px">${escapeHtml(vm.label)} · ${deal.score}/100</h2>
-        <p style="margin:4px 0 0;font-size:13px;color:var(--ink-muted)">${escapeHtml(vm.summary)}</p>
+        <p style="margin:4px 0 0;font-size:13px;color:var(--muted)">${escapeHtml(vm.summary)}</p>
       </div>
       <dl class="verdict-kv" style="margin:0">
         <dt>Audit Evidence</dt>

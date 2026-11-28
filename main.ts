@@ -1,4 +1,4 @@
-// FloorPrice submission packager (Node 22, standard library only).
+// NetPrice submission packager (Node 22, standard library only).
 // Copies the static app/ and screenshots/ into the output directory, verifies
 // required entry assets, and writes a canonical dossier.json via the unchanged
 // vendored makefun-frontend library.

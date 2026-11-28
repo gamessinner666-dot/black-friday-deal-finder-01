@@ -8,7 +8,7 @@ export const DEFAULT_FILTERS = {
   verdict: 'all',
   hideTraps: false,
   sort: 'score',
-  viewMode: 'cards',
+  viewMode: 'desk',
 };
 
 export function collectFacets(deals) {
@@ -97,5 +97,5 @@ export function parseHashRoute(hashText) {
   if (pathPart === '/compare') return { route: 'compare', dealId: null, params };
   if (pathPart === '/traps') return { route: 'traps', dealId: null, params };
   if (pathPart === '/method') return { route: 'method', dealId: null, params };
-  return { route: 'board', dealId: null, params };
+  return { route: 'desk', dealId: null, params };
 }

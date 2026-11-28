@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/gamessinner666-dot/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/gamessinner666-dot/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-**FloorPrice** — a static, zero-dependency Black Friday & Cyber Monday 2026 deal finder built from live-checked deals across 15+ retailers, with honest price-floor verdicts (Record Low, Strong Cut, Routine Sale, and Padded List detection), cross-store comparisons, promo codes, working search & multi-facet filters, a shortlist savings calculator, and a mobile-ready layout.
+**NetPrice** — a static, zero-dependency Black Friday & Cyber Monday 2026 deal desk built from 130+ live-checked deals across 15+ retailers, with large-type scannable rows, on-card cross-store price chips, honest price-floor verdicts (Record Low, Strong Cut, Routine Sale, and Padded List catches), verified promo codes, multi-facet search & filters, a shortlist savings calculator, and a mobile-ready layout.
 
 ## Run it
 
